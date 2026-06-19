@@ -7,7 +7,7 @@ com\example\imclient\CampusImClientApplication.class
 com\example\imclient\model\ApiResponse.class
 com\example\imclient\net\ApiClient$ProgressRequestBody.class
 com\example\imclient\net\ApiClient$ProgressListener.class
-com\example\imclient\ui\ChatView$3.class
+com\example\imclient\ui\ChatView$FriendCell.class
 com\example\imclient\ui\ChatView$ProgressDialog.class
 com\example\imclient\net\WebSocketClientManager.class
 com\example\imclient\ui\LoginView.class
